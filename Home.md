@@ -1,4 +1,4 @@
-# <a href="https://github.com/paishee/unityscript"><img height=100 src="https://github.com/paishee/unityscript/blob/main/assets/unityscript%20w%20text.png" alt="UnityScript"> Docs
+# <a href="https://github.com/paishee/unityscript"><img height=75 src="https://github.com/paishee/unityscript/blob/main/assets/unityscript%20w%20text.png" alt="UnityScript"> Docs
 
 the hub for UnityScript information, most things will appear here.. eventually.. when I get around to it<br>
 
