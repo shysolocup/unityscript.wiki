@@ -1,1 +1,1 @@
-# <img height=25 src="https://github.com/paishee/unityscript/blob/main/assets/unityscript%20w%20text.png" alt="UnityScript"> Docs
+# <img height=30 src="https://github.com/paishee/unityscript/blob/main/assets/unityscript%20w%20text.png" alt="UnityScript"> Docs
