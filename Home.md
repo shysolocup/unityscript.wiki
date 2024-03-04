@@ -48,15 +48,4 @@ npm install paishee/unityscript
 
 </tr></table>
 
-### Installations
-> the stable release versions are published on npm:
-> ```console
-> npm i unityscript
-> ```
-
-> dev versions with new experimental features are here on github:
-> ```console
-> npm i paishee/unityscript
-> ```
-
 <br>
