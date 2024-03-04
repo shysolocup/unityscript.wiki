@@ -20,7 +20,7 @@ stable release versions are on [npm](https://npmjs.com/package/unityscript)
 
 </td><td>
 
-experimental versions are here on github
+experimental versions are on [github](https://github.com/paishee/unityscript)
 
 </td></tr><tr><td>
 
@@ -31,7 +31,7 @@ npm install unityscript
 </td><td>
 
 ```console
-npm install paishee/unityscript
+npm install paishee/unityscript      
 ```
 
 </td>
