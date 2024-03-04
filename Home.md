@@ -18,31 +18,23 @@ the hub for UnityScript information, most things will appear here.. eventually..
 
 stable release versions are on [npm](https://npmjs.com/package/unityscript)
 
+</td><td>
+
+experimental versions are here on github
+
 </td></tr><tr><td>
 
 ```console
 npm install unityscript
 ```
 
-</td>
-
-</table>
-</td>
-
-<td>
-
-<table><tr><td>
-
-experimental versions are here on github:
-
-</td></tr><tr><td>
+</td><td>
 
 ```console
 npm install paishee/unityscript
 ```
 
-</td></tr>
-
+</td>
 </table>
 </td>
 
